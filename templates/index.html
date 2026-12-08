@@ -1,0 +1,471 @@
+{% extends 'base.html' %}
+
+{% block title %} Main Page {% endblock %}
+
+{% block content %}
+<main>
+    <!--
+        - #SIDEBAR
+      -->
+    <aside class="sidebar" data-sidebar>
+        <div class="sidebar-info">
+            <figure class="avatar-box">
+               <!-- TODO: replace avatar.svg with your photo (e.g. static/images/andres.jpg) -->
+               <img src="./static/images/avatar.svg" alt="Andres Castro Siller" width="80">
+            </figure>
+            <div class="info-content">
+                <h1 class="name" title="Andres Alejandro Castro Siller">Andres Castro Siller</h1>
+                <p class="title">Business &amp; Data Analyst</p>
+            </div>
+
+            <button class="info_more-btn" data-sidebar-btn>
+                <span>Show Contacts</span>
+                <ion-icon name="chevron-down"></ion-icon>
+            </button>
+        </div>
+
+        <div class="sidebar-info_more">
+            <div class="separator"></div>
+            <ul class="contacts-list">
+                <li class="contact-item">
+                    <div class="icon-box">
+                        <ion-icon name="mail-outline"></ion-icon>
+                    </div>
+                    <div class="contact-info">
+                        <p class="contact-title">Email</p>
+                        <a href="mailto:acastrosiller@gmail.com" class="contact-link">acastrosiller@gmail.com</a>
+                    </div>
+                </li>
+                <li class="contact-item">
+                    <div class="icon-box">
+                        <ion-icon name="phone-portrait-outline"></ion-icon>
+                    </div>
+                    <div class="contact-info">
+                        <p class="contact-title">Phone</p>
+                        <a href="tel:+525534880584" class="contact-link">+52 55 3488 0584</a>
+                    </div>
+                </li>
+                <li class="contact-item">
+                    <div class="icon-box">
+                        <ion-icon name="language-outline"></ion-icon>
+                    </div>
+                    <div class="contact-info">
+                        <p class="contact-title">Languages</p>
+                        <p class="contact-link">Spanish · English</p>
+                    </div>
+                </li>
+                <li class="contact-item">
+                    <div class="icon-box">
+                        <ion-icon name="location-outline"></ion-icon>
+                    </div>
+                    <div class="contact-info">
+                        <p class="contact-title">Location</p>
+                        <address>Mexico City, Mexico</address>
+                    </div>
+                </li>
+            </ul>
+            <div class="separator"></div>
+                <ul class="social-list">
+                    <li class="social-item">
+                        <a target="_blank" href="https://github.com/AndresCS11" class="social-link" aria-label="GitHub">
+                          <ion-icon name="logo-github"></ion-icon>
+                        </a>
+                    </li>
+                </ul>
+        </div>
+    </aside>
+
+    <!--
+        - #MAIN CONTENT
+    -->
+
+    <div class="main-content">
+        <nav class="navbar">
+            <ul class="navbar-list">
+                <li class="navbar-item">
+                    <button class="navbar-link  active" data-nav-link>About</button>
+                </li>
+                <li class="navbar-item">
+                    <button class="navbar-link" data-nav-link>Resume</button>
+                </li>
+                <li class="navbar-item">
+                    <button class="navbar-link" data-nav-link>Portfolio</button>
+                </li>
+                <li class="navbar-item">
+                    <button class="navbar-link" data-nav-link>Certifications</button>
+                </li>
+            </ul>
+        </nav>
+
+        <article class="about  active" data-page="about">
+            <header>
+                <h2 class="h2 article-title">About me</h2>
+            </header>
+                <section class="about-text">
+                    <p>
+                        I'm a Business Analyst in Mexico City who turns large datasets into dashboards, reports and
+                        tools that teams use to make decisions. I currently work on finance and marketing operations
+                        for food delivery at DiDi, where I build Power BI dashboards, automate reporting with Python
+                        and SQL, and recently built an AI tool that writes cited competitor briefs.
+                    </p>
+                    <p>
+                        My path started in science: a B.S. in Biology at UNAM, a Master's in Data Science at ECOSUR,
+                        and field research and predictive modeling for the University of Oregon. A graduate
+                        certificate in Analytics for Business Decision Making at George Brown Polytechnic then took
+                        me into business analytics. I've also led teams of 10 to 20 people and worked directly with
+                        clients, so I care as much about the people using the numbers as about the numbers themselves.
+                    </p>
+                </section>
+
+                <section class="service">
+                    <h3 class="h3 service-title">What I Do</h3>
+                    <ul class="service-list">
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="./static/images/statistics.svg" alt="Analytics icon" width="40">
+                            </div>
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Business Analytics &amp; BI</h4>
+                                <p class="service-item-text">
+                                    KPI design, executive reporting and Power BI / Tableau dashboards that link
+                                    operational metrics to business goals.
+                                </p>
+                            </div>
+                        </li>
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                              <img src="./static/images/data-edit.svg" alt="Data engineering icon" width="40">
+                            </div>
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Data Engineering &amp; SQL</h4>
+                                <p class="service-item-text">
+                                    Extracting, modeling and cleaning large datasets with SQL, Python, Snowflake and
+                                    Databricks, and automating the reports built on top of them.
+                                </p>
+                            </div>
+                        </li>
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                              <img src="./static/images/icon-dev.svg" alt="AI icon" width="40">
+                            </div>
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">AI &amp; Automation</h4>
+                                <p class="service-item-text">
+                                    LLM-powered tools, RAG and AI agents with OpenAI, Claude and Gemini, plus Python
+                                    automation that removes repetitive work.
+                                </p>
+                            </div>
+                        </li>
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="./static/images/test-tube.svg" alt="Research icon" width="40">
+                            </div>
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Research &amp; Statistics</h4>
+                                <p class="service-item-text">
+                                    Experimental design, predictive models and spatial analysis in R, Python and QGIS,
+                                    from years of scientific field research.
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+            <div class="modal-container" data-modal-container>
+                <div class="overlay" data-overlay></div>
+                    <section class="testimonials-modal">
+                        <button class="modal-close-btn" data-modal-close-btn>
+                            <ion-icon name="close-outline"></ion-icon>
+                        </button>
+                        <div class="modal-content">
+                            <h4 class="h3 modal-title" data-modal-title></h4>
+                            <div data-modal-text></div>
+                        </div>
+                    </section>
+            </div>
+        </article>
+
+    <!--
+        - #RESUME
+    -->
+
+        <article class="resume" data-page="resume">
+            <header>
+                <h2 class="h2 article-title">Resume</h2>
+            </header>
+
+            <section class="timeline">
+                <div class="title-wrapper">
+                    <div class="icon-box">
+                        <ion-icon name="briefcase"></ion-icon>
+                    </div>
+                    <h3 class="h3">Experience</h3>
+                </div>
+                <ol class="timeline-list">
+                    <li class="timeline-item">
+                        <h4 class="h4 timeline-item-title">Business Analyst · DiDi Chuxing</h4>
+                        <span>01/2026 to present · Mexico City</span>
+                        <p class="timeline-text">
+                            <b>Finance Marketing Operations</b>
+                            <br><br>
+                            Partner with Ops, Data Science and Data Warehouse teams to translate business needs into
+                            dashboards and executive reports, linking operational metrics to KPIs across food delivery units.
+                            <br><br>
+                            Own end-to-end data lifecycles, extracting, modeling and analyzing large-scale datasets with
+                            Python and SQL, automating recurring reports and documenting logic for traceability.
+                            <br><br>
+                            Monitor KPIs and partner performance through Power BI dashboards, diagnosing anomalies and
+                            escalating issues to stakeholders and headquarters in China.
+                            <br><br>
+                            Built an AI competitor-intelligence tool (Python, OpenAI, Claude, Gemini) that turns news on
+                            Uber, Rappi and DiDi into cited briefs, enabling faster tracking of competitor pricing,
+                            promotions and market moves.
+                        </p>
+                    </li>
+                    <li class="timeline-item">
+                        <h4 class="h4 timeline-item-title">Operations &amp; Administration Manager · Anillos a la medida</h4>
+                        <span>07/2025 to 12/2025 · Mexico City</span>
+                        <p class="timeline-text">
+                            <b>Sales of construction materials</b>
+                            <br><br>
+                            Led root cause analysis on manufacturing and supply chain workflows, increasing monthly
+                            production by 25% through resource re-allocation in a family business.
+                            <br><br>
+                            Managed daily operations, budgeting and client/supplier coordination while supervising a
+                            cross-functional team of 20 people, resolving operational issues in real time.
+                            <br><br>
+                            Designed internal operational frameworks to monitor budget variances and material
+                            investments, improving overall cost-efficiency.
+                        </p>
+                    </li>
+                    <li class="timeline-item">
+                        <h4 class="h4 timeline-item-title">Data Science Field Coordinator · University of Oregon</h4>
+                        <span>05/2023 to 05/2024 · Eugene, Oregon, USA</span>
+                        <p class="timeline-text">
+                            Designed and executed large-scale field experiments and predictive models in R Studio,
+                            managing data tracking and reporting for the USDA, US Forest Service and Weyerhaeuser.
+                            <br><br>
+                            Built and maintained spatial and tabular databases using SQL, Python and QGIS, writing
+                            scripts to automate processing and quality control of over 1M data points.
+                            <br><br>
+                            Built interactive Power BI and Tableau dashboards to monitor project execution metrics,
+                            translating technical findings into clear insights for non-technical stakeholders.
+                        </p>
+                    </li>
+                    <li class="timeline-item">
+                        <h4 class="h4 timeline-item-title">Research Consultant · ECOSUR</h4>
+                        <span>09/2018 to 05/2023 · Chiapas, Mexico</span>
+                        <p class="timeline-text">
+                            <b>Project &amp; Client Management</b>
+                            <br><br>
+                            Supervised a team of 10 professionals conducting environmental risk assessments, serving as
+                            main client contact and delivering data-backed insights to executive clients.
+                            <br><br>
+                            Coordinated logistics for the 2020 VII Fair Trade International Symposium with the EU
+                            (600 participants), the Mesoamerican Native Bee Committee and the Bombus 3.0 Congress, and
+                            delivered training courses.
+                            <br><br>
+                            Created and maintained a 500K-record database and directed field experiments integrating
+                            data analytics, geographic mapping and predictive modeling to mitigate environmental risks.
+                        </p>
+                    </li>
+                </ol>
+            </section>
+
+            <section class="timeline">
+                <div class="title-wrapper">
+                    <div class="icon-box">
+                        <ion-icon name="people-outline"></ion-icon>
+                    </div>
+                    <h3 class="h3">Client &amp; Account Management</h3>
+                </div>
+                <ol class="timeline-list">
+                    <li class="timeline-item">
+                        <h4 class="h4 timeline-item-title">Manager &amp; Bartender · Carmelitas</h4>
+                        <span>02/2025 to 07/2025 · Toronto, Canada</span>
+                        <p class="timeline-text">
+                            Managed customer accounts and resolved client issues in real time, increasing 5-star
+                            reviews by 40%, and administered the Clover POS platform and database to automate kitchen
+                            and inventory workflows.
+                        </p>
+                    </li>
+                    <li class="timeline-item">
+                        <h4 class="h4 timeline-item-title">Manager &amp; Bartender · El Naufragio</h4>
+                        <span>01/2019 to 03/2023 · San Cristóbal, Mexico</span>
+                        <p class="timeline-text">
+                            Coordinated a 20-person kitchen and floor team serving 300+ clients nightly in a fast-paced
+                            environment, increasing 5-star customer reviews by 20%.
+                        </p>
+                    </li>
+                </ol>
+            </section>
+
+            <section class="timeline">
+                <div class="title-wrapper">
+                    <div class="icon-box">
+                        <ion-icon name="book-outline"></ion-icon>
+                    </div>
+                  <h3 class="h3">Education</h3>
+                </div>
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">
+                                Graduate Certificate, Analytics for Business Decision Making · George Brown Polytechnic
+                            </h4>
+                            <span>09/2024 to 04/2025 · Toronto, Canada</span>
+                            <p class="timeline-text">
+                                <b>GPA 3.7</b>
+                                <br>
+                                Applied SQL, Python, Power BI, Excel, Databricks and Google Analytics to business cases
+                                in KPI design, forecasting, process automation and executive dashboards.
+                            </p>
+                        </li>
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">
+                                Master's degree in Data Science · El Colegio de la Frontera Sur (ECOSUR)
+                            </h4>
+                            <span>03/2021 to 03/2023 · Chiapas, Mexico</span>
+                            <p class="timeline-text">
+                                <b>Avg. 9.5/10</b>
+                                <br>
+                                <b>Thesis:</b> Spatio-temporal monitoring of neotropical bumblebee nest behavior under
+                                the influence of pesticides. Built automated monitoring systems on Raspberry Pi and
+                                Linux, processing sensor data with Python (Pandas, NumPy) and R models.
+                            </p>
+                        </li>
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">
+                                B.S. in Biology · National Autonomous University of Mexico (UNAM)
+                            </h4>
+                            <span>08/2015 to 06/2018 · Mexico City</span>
+                            <p class="timeline-text">
+                                <b>Specialization in Biochemistry and Biostatistics · GPA 9.1/10</b>
+                                <br>
+                                <b>Thesis:</b> Quantified how diet (protein and sugar sources) drives bumblebee colony
+                                growth; designed the experiment, built the dataset and applied statistical models in
+                                Python and R.
+                            </p>
+                        </li>
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Languages</h4>
+                            <span>IELTS 05/2025</span>
+                            <p class="timeline-text">
+                                <b>English:</b> IELTS CEFR C2 Business Proficiency
+                                <br>
+                                <b>Spanish:</b> Native · <b>French:</b> Intermediate · <b>Portuguese:</b> Beginner
+                            </p>
+                        </li>
+                    </ol>
+            </section>
+
+            <section class="skill">
+                <h3 class="h3 skills-title">Skills</h3>
+                <ul class="skills-tags">
+                    <li>Python</li><li>SQL</li><li>Power BI</li><li>Tableau</li><li>Snowflake</li>
+                    <li>Databricks</li><li>R</li><li>Excel</li><li>LLMs &amp; RAG</li><li>AI Agents</li>
+                    <li>Process Automation</li><li>KPI Tracking</li><li>Agile</li><li>QGIS</li><li>Bilingual</li>
+                </ul>
+            </section>
+        </article>
+
+    <!--
+        - #PORTFOLIO
+      -->
+
+        <article class="portfolio" data-page="portfolio">
+            <header>
+                <h2 class="h2 article-title">Portfolio</h2>
+            </header>
+            <section class="projects">
+                <ul class="filter-list">
+                    <li class="filter-item"><button class="active" data-filter-btn>All</button></li>
+                    <li class="filter-item"><button data-filter-btn>AI &amp; Machine Learning</button></li>
+                    <li class="filter-item"><button data-filter-btn>SQL &amp; Data Engineering</button></li>
+                    <li class="filter-item"><button data-filter-btn>Dashboards</button></li>
+                    <li class="filter-item"><button data-filter-btn>Python Automation</button></li>
+                </ul>
+
+                <div class="filter-select-box">
+                    <button class="filter-select" data-select>
+                        <div class="select-value" data-selecct-value>Select Category</div>
+                        <div class="select-icon">
+                          <ion-icon name="chevron-down"></ion-icon>
+                        </div>
+                    </button>
+
+                    <ul class="select-list">
+                        <li class="select-item"><button data-select-item>All</button></li>
+                        <li class="select-item"><button data-select-item>AI &amp; Machine Learning</button></li>
+                        <li class="select-item"><button data-select-item>SQL &amp; Data Engineering</button></li>
+                        <li class="select-item"><button data-select-item>Dashboards</button></li>
+                        <li class="select-item"><button data-select-item>Python Automation</button></li>
+                    </ul>
+                </div>
+
+                <ul class="project-list">
+                    {% set projects = [
+                        ("mx-delivery-briefs", "delivery-briefs", "AI Market Intelligence Briefs", "LLMs · Web Scraping", "ai & machine learning"),
+                        ("Capstone-Project-for-Stock-Prediction-Model", "stock-prediction", "Stock Prediction Model", "Forecasting · Python", "ai & machine learning"),
+                        ("Flipkar-Sentiment-Analysis", "sentiment", "Flipkart Sentiment Analysis", "NLP · Python", "ai & machine learning"),
+                        ("sql-data-warehouse-project", "sql-warehouse", "SQL Data Warehouse", "ETL · Data Modeling", "sql & data engineering"),
+                        ("sql-data-analytics-report", "sql-analytics", "SQL Analytics Report", "Advanced SQL", "sql & data engineering"),
+                        ("Power-BI", "power-bi", "Power BI Reports", "Data Visualization", "dashboards"),
+                        ("Tableau-Dashboard", "tableau", "Tableau Dashboard", "Data Visualization", "dashboards"),
+                        ("Amazon_Price_Tracker_main", "amazon", "Amazon Price Tracker", "Web Scraping", "python automation"),
+                        ("LinkedIn_Job_Application_Scrapper", "linkedin", "LinkedIn Job Application Bot", "Selenium", "python automation"),
+                    ] %}
+                    {% for repo, image, title, subtitle, category in projects %}
+                    <li class="project-item active" data-filter-item data-category="{{ category }}">
+                        <a target="_blank" href="https://github.com/AndresCS11/{{ repo }}">
+                            <figure class="project-img">
+                                <div class="project-item-icon-box">
+                                    <ion-icon name="eye-outline"></ion-icon>
+                                </div>
+                                <img src="./static/images/projects/{{ image }}.svg" alt="{{ title }}" loading="lazy">
+                            </figure>
+                            <h3 class="project-title">{{ title }}</h3>
+                            <p class="project-category">{{ subtitle }}</p>
+                        </a>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </section>
+        </article>
+
+      <!--
+        - #CERTIFICATIONS
+      -->
+
+        <article class="blog" data-page="certifications">
+            <header>
+                <h2 class="h2 article-title">Certifications</h2>
+            </header>
+            <section class="blog-posts">
+                <ul class="blog-posts-list-2">
+                    {% set certifications = [
+                        ("Google", "Google Advanced Data Analytics", "analytics-outline"),
+                        ("Google Cloud", "Google Cloud Data Analytics", "cloud-outline"),
+                        ("AWS", "AWS Cloud Essentials", "cloud-done-outline"),
+                        ("Databricks", "Databricks for Data Analysts", "layers-outline"),
+                        ("Technical Certificate", "SQL", "server-outline"),
+                        ("Technical Certificate", "AI Engineer: LLMs, RAG, QLoRA & Agents", "sparkles-outline"),
+                    ] %}
+                    {% for issuer, name, icon in certifications %}
+                    <li class="blog-post-item">
+                        <a>
+                            <div class="blog-content">
+                                <ion-icon class="cert-icon" name="{{ icon }}"></ion-icon>
+                                <div class="blog-meta">
+                                    <p class="blog-category">{{ issuer }}</p>
+                                </div>
+                                <h3 class="h3 blog-item-title">{{ name }}</h3>
+                            </div>
+                        </a>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </section>
+        </article>
+    </div>
+</main>
+{% endblock %}
